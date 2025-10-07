@@ -20,15 +20,21 @@ This scraper fetches quotes, authors, and tags from [https://quotes.toscrape.com
 
 ## Project Structure
 
+```
 src/
 ├── main.rs # Entry point: runs the scraper and prints output
 └── scraper.rs # Contains scraping logic (Quote struct + scrape_quotes function)
 
+```
 ---
 
 ## How it works? 
 
+
+```
 [HTTP GET Request] --> [HTML Response] --> [Parse DOM] --> [Select Elements] --> [Extract Data] --> [Print/Return Quotes] 
+
+```
 
 
 --- 
